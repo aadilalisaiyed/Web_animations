@@ -1,0 +1,20 @@
+[
+  {
+    "id": "Flow",
+    "meanMs": 9.25,
+    "medianMs": 7,
+    "p95Ms": 20.8
+  },
+  {
+    "id": "Orbit",
+    "meanMs": 6.94,
+    "medianMs": 6.9,
+    "p95Ms": 7
+  },
+  {
+    "id": "Drift",
+    "meanMs": 7.06,
+    "medianMs": 7,
+    "p95Ms": 7.1
+  }
+]
