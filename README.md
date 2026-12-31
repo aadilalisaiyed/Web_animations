@@ -6,14 +6,14 @@ An independent React playground for evaluating 15 proposed free Framer component
 
 ## Publish on GitHub Pages
 
-The `docs/` folder contains the prebuilt site, including assets and license notices.
+The repository root and `docs/` both serve the same production build. The root page loads its assets from `docs/` without changing the address in the browser.
 
 1. Open [Settings → Pages](https://github.com/aadilalisaiyed/Web_animations/settings/pages).
 2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-3. Select **main** and **/docs**, then click **Save**.
+3. Select **main** and **/(root)**, then click **Save**. If Pages is already configured for **/docs**, you can keep that setting.
 4. When the deployment finishes, use **Visit site**. The expected URL is [aadilalisaiyed.github.io/Web_animations/](https://aadilalisaiyed.github.io/Web_animations/).
 
-To update the site after changing source files, run `npm run build:pages` and commit the regenerated `docs/` folder alongside the source. GitHub Pages will publish the updated folder after the push. See [GitHub’s publishing instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+Edit the source template in `src/index.html`. After changing the app, run `npm run build:pages` and commit both the generated root `index.html` and the regenerated `docs/` folder alongside the source. GitHub Pages will publish the changes after the push. See [GitHub’s publishing instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
 ## Run locally
 
